@@ -1,0 +1,10 @@
+*.mp4 !text !filter !merge !diff
+*.mov !text !filter !merge !diff
+*.avi !text !filter !merge !diff
+*.mkv !text !filter !merge !diff
+*.webm !text !filter !merge !diff
+*.wmv !text !filter !merge !diff
+*.flv !text !filter !merge !diff
+*.m4v !text !filter !merge !diff
+*.mpeg !text !filter !merge !diff
+*.mpg !text !filter !merge !diff
