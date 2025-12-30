@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="description" content="Portfolio of Mathys Moles, Game Designer and Developer.">
+  <meta name="author" content="Mathys Moles">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Portfolio of Mathys Moles | Game Designer & Developer</title>
+
+  <link rel="icon" href="Assets/Touraki/TOURAKI_LOGO.png">
+  <link rel="stylesheet" href="style/fonts.css">
+  <link rel="stylesheet" href="style/reset.css">
+  <link rel="stylesheet" href="style/header.css">
+  <link rel="stylesheet" href="style/projects.css">
+  <link rel="stylesheet" href="style/homepage.css">
+  <link rel="stylesheet" href="style/about.css">
+  <link rel="stylesheet" href="style/footer.css">
+  <link rel="stylesheet" href="style/animations.css">
+  <link rel="stylesheet" href="style/responsive.css">
+
+</head>
+
+<body>
+
+  <header>
+    <nav class="contentLigne option">
+      <p class="button ender" id="HomePageButton" data-key="Home">Home.</p>
+      <p class="button ender" id="AboutButton" data-key="About">About.</p>
+      <p class="button ProjectButton ender" data-key="Proj">Projects.</p>
+    </nav>
+
+    <!-- <div class="checkbox-wrapper-41" id="TardButton">
+      <input type="checkbox">
+    </div>  -->
+
+    <div id="Sticker">
+      <p data-key="Stick">Internship <br>✨May–August 2026✨</p>
+    </div> 
+  </header>
+
+  <div class="section-wrapper" style="position: relative;">
+
+    <section id="HomePage">
+      <div class="contentLigne" id="TexteSwap" style="flex-wrap: wrap;">
+        <p data-key="StartSwitch" class="SameTexte">I am</p>
+        <h1 id="SwitchTexte" class="SameTexte">Mathys Moles </h1>
+        <p id="TexteBar">|</p>
+      </div>
+    </section>
+    <canvas id="bubbleCanvas"></canvas>
+
+    <img id="TransitionCloud" src="Assets/background/BACKGROUND_CLOUD.png" 
+       alt="Cloud" 
+      >
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+      <img src="Assets/ion/MATHYS_MOLES.png" alt="Mathys Moles" id="Portait" style="width: 50%;">
+      <div id="AboutTexte" class="about-inner" role="region" aria-labelledby="about-title">
+        <div class="about-text">
+          <p class="kicker fade-up" data-key="AboutA">
+            As a child, I used to turn aquariums into little living worlds — a lesson in balance, patience, and composition that I now apply to game design.
+          </p>
+          <h2 class="fade-up" id="about-title">
+            <span id="cloud" class="highlight">Mathys Moles</span> — Game Design &amp; Programming <span id="cloud" class="highlight">ISART</span> — second year
+          </h2>
+          <div id="switchAbout">
+            <p class="fade-up" Data-key="AboutB">
+              I love telling stories through gameplay, blending thoughtful mechanics and immersive atmospheres.
+            </p>
+            <p class="fade-up" Data-key="AboutC">
+              I have designed <strong>serious games</strong> for the <strong>Belgian Poison Center</strong> and the
+              <strong>French Red Cross</strong>, where pedagogy and technical precision meet.
+            </p>
+            <p class="fade-up" Data-key="AboutD">
+              <strong>Curious, innovative, and adventurous</strong>, I aim for video game studios — <strong>actively seeking a 2–4 month internship (May–August 2026)</strong> to join a team and turn ideas into playable experiences.
+            </p>
+          </div>
+          <p class="fade-up meta" Data-key="AboutE">
+            To create this portfolio, I taught myself <strong>HTML & CSS</strong> and then
+            <strong>JavaScript</strong> to enrich interactivity — a concrete proof of my curiosity and will to learn.
+          </p>
+
+          <div class="fade-up ctas">
+            <p class="btn btn-primary ProjectButton" Data-key="AboutF">See my projects</p>
+            <p class="btn btn-ghost" id="ContactButton" Data-key="AboutG">Contact me</p>
+          </div>
+
+          <div class="fade-up tech-badges">
+            <span class="badge love" data-type="juiciness">Juiciness Lover🍹</span>
+
+            <span class="badge love" data-type="ux">UX💘</span>
+            <span class="badge love" data-type="gamefeel">Game Feel & Feed Back🔥</span>
+            <span class="badge love" Data-key="AboutH" data-type="experimentateur">Prototypeur🧪</span>
+            <span class="badge love" data-type="gamefeel">Emerging system🌱</span>
+            <span class="badge love" data-type="gamefeel">IA🤖</span>
+            <span class="badge love" Data-key="AboutI" data-type="créativité">Creativity🎨</span>
+            <span class="badge love" data-type="gameplayprogrammer">Gameplay Programmer🕹️</span>
+            <span class="badge lang" data-type="c#">C#</span>
+            <span class="badge lang" >C++</span>
+            <span class="badge lang" >Comput Shaders</span>
+            <span class="badge lang" data-type="web">HTML</span>
+            <span class="badge lang" data-type="web">CSS</span>
+            <span class="badge lang" data-type="web">JavaScript</span>
+            <span class="badge engine" data-type="unity">Unity</span>
+            <span class="badge engine" data-type="godot">Godot</span>      
+            <span class="badge Tools" data-type="adobe">Figma</span>
+            <span class="badge Tools" data-type="adobe">Adobe</span>
+            <span class="badge Tools" data-type="adobe">Office</span>
+            <span class="badge Tools" data-type="adobe">Apps Script</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ProjectScreen and other sections -->
+  <section id="ProjectScreen">
+    <div id="Container">
+      <div id="SideTags"></div>
+      <div id="Column">
+        <h3 id="ProjectTitel"></h3>
+        <video id="Gamplay" src="Assets/Demo/SHUMP _ MUSIC GAME.mp4" controls playsinline></video>
+        <div id="ProjectDescrib">
+        </div>
+      </div>
+      <div id="SideCollab"></div>
+    </div>
+  </section>
+
+  <section id="BackProjects">
+    <section id="TagsSelector">
+      <p>Select one tag to filter my projects</p>
+      <div id="ButtonTagsContainer"> </div>
+    </section>
+
+    <section id="Projects"></section>
+
+    <footer>
+      <section id="Contact">
+        <a href="https://www.linkedin.com/in/mathys-moles/" target="_blank" rel="noopener" class="contactSection button"
+          style="display: flex;">
+          <!-- <span class="infoButton">Opens a new LinkedIn page</span> -->
+          <img src="Assets/ion/icons8-linkedin-50.png" alt="LinkedIn icon">
+          <div>
+            <p class="principal">LinkedIn</p>
+            <p class="secondary">my professional profile</p>
+          </div>
+        </a>
+        <img src="Assets/ion/icons8-flèche-développer-96.png" alt="arrow down" id="ScrollButton" class="button">
+        <a href="mailto:mathysmoles@gmail.com" id="SendMail" class="contactSection button" style="display: flex;"
+          rel="noopener">
+          <span class="infoButton">Copy the email address</span>
+          <img src="Assets/ion/icons8-message-48.png" alt="mail envelope">
+          <div>
+            <p class="principal">Mail</p>
+            <p class="secondary">mathysmoles@gmail.com</p>
+          </div>
+        </a>
+      </section>
+    </footer>
+  </section>
+
+  <!-- Scripts -->
+  <script src="Scripts/Script.js" defer></script>
+  <script src="Scripts/Project.js" defer></script>
+  <script src="Scripts/Bubbles.js" defer></script> <!-- New script for bubbles -->
+</body>
+
+</html>
