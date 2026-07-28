@@ -1,3 +1,13 @@
+git lfs track "*.mp4"
+git lfs track "*.mov"
+git lfs track "*.avi"
+git lfs track "*.mkv"
+git lfs track "*.webm"
+git lfs track "*.wmv"
+git lfs track "*.flv"
+git lfs track "*.m4v"
+git lfs track "*.mpeg"
+git lfs track "*.mpg"
 *.mp4 !text !filter !merge !diff
 *.mov !text !filter !merge !diff
 *.avi !text !filter !merge !diff
