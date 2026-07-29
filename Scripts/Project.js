@@ -8,8 +8,41 @@ const MAYSON = '<a href="https://www.linkedin.com/in/ma%C3%AFtson-pierre-7498273
 
 // EMPTY <a href="" target="_blank rel="noopener""></a>
 const PROJECTS = [
-     {
-        Date: "February/2026",
+   
+      {
+        Date: "2 mois - Mai/2026",
+        Title: 'VR - Experience',
+        resume: `.`,
+        description: `.`,
+        tags: [],
+        collabs: [`Collaborators:`, `Dev : <br> ${MATHYS} <br> ${MARCO}`],
+        video: 'Assets/Demo/AnnedeBretagne.mp4',
+        poster: 'Assets/Demo/AnnedeBretagne.mp4'
+    },
+  
+    
+    {
+        Date: "1 semain - March/2026",
+        Title: 'Enemy With Utility IA 🔫🤖',
+        resume: `.`,
+        description: `.`,
+        tags: ['love/IA', 'love/Utility IA',  'love/Solo Dev', 'engine/Unity', 'lang/C#'],
+        collabs: [`Collaborators:`, `Dev : <br> ${MATHYS}`],
+        video: 'Assets/Demo/Utility_IA/Utility_IA_MIX.mp4',
+        poster: 'Assets/Demo/Utility_IA/Utility_IA_MIX.mp4'
+    },
+       {
+        Date: "2 jours - Janvier/2026",
+        Title: 'Tool - Music',
+        resume: `.`,
+        description: `.`,
+        tags: [],
+        collabs: [`Collaborators:`, `Dev : <br> ${MATHYS} <br> ${MARCO}`],
+        video: '',
+        poster: ''
+    },
+       {
+        Date: "2 mois -February/2026",
         Title: 'Platformer - Selva',
         resume: `.`,
         description: `.`,
@@ -19,17 +52,7 @@ const PROJECTS = [
         poster: ''
     },
     {
-        Date: "March/2026",
-        Title: 'Enemy With Utility IA 🔫🤖',
-        resume: `.`,
-        description: `.`,
-        tags: ['love/IA', 'love/Utility IA',  'love/Solo Dev', 'engine/Unity', 'lang/C#'],
-        collabs: [`Collaborators:`, `Dev : <br> ${MATHYS}`],
-        video: 'Assets/Demo/Utility_IA/Utility_IA_MIX.mp4',
-        poster: 'Assets/Demo/Utility_IA/Utility_IA_MIX.mp4'
-    },
-    {
-        Date: "July/2025",
+        Date: "5 jours - July/2025",
         Title: 'Remix Where’s Waldo - Crowd Algo 🔍',
         resume: `<strong>Godot Jam – Invisible</strong> 👀.<br>For this project, I wanted to <em>reinvent a concept</em> to elevate it, which allowed me to discover<span style="color: #59cdacff; font-weight: bold;"> the beauty of the boids algorithm.</span>`,
         description: ` <p>In this project, we decided to focus entirely on <span class="highlight">originality</span> ✨, by twisting the theme <span class="highlight">Invisible</span>. As Edgar Allan Poe wrote in <em>The Man of the Crowd</em>, being invisible can also mean not being seen, losing one’s identity. I studied the <span class="highlight">crowd</span> algorithm to give life and behavior to our crowd, with which the player could interact.</p>
@@ -55,7 +78,7 @@ const PROJECTS = [
         poster: 'Assets/Demo/AlgoVersGamePlay-GameJam.mp4'
     },
     {
-        Date: "May/2025",
+        Date: " 3 semain - May/2025",
         Title: 'Miam - Serious Game 🍄',
         resume: `  <strong>Project for the Belgian Poison Center 🍯</strong><br>
     I had to teach players various concepts, and I did everything to link it to an experience that was both 
@@ -95,7 +118,7 @@ const PROJECTS = [
         poster: 'Assets/Demo/Miam - Serious Game.mp4'
     },
     {
-        Date: "September/2025",
+        Date: "1 semain - September/2025",
         Title: 'Make IA to give life to robot 🤖🗯️',
         resume: `<strong>Godot Jam – Unity-Sentis</strong><br>
 An <em>interactive</em> prototype built to leverage the power of 
@@ -153,68 +176,67 @@ emergent systems, and experimental AI integration.
         video: 'Assets/Demo/Patoune_IA.mp4',
         poster: 'Assets/Demo/Patoune_IA.mp4'
     },
-//      {
-//          Date: "December/2025",
-//         Title: 'Raw Bim - Rush 🧊',
-//         resume: `My assignment on this project was very specific: to recreate an already existing game.
-// My only areas of differentiation were the game feel and the assets.
-// This project therefore validated my skills in 3D, but above all in game feel.`,
-//         description: `<p>
-// For this project, my assignment was extremely <span class="highlight">specific</span>: reproducing an already existing game.  
-// This constraint left me with only two real axes of differentiation: 
-// <span class="highlight">game feel</span> and <span class="highlight">assets</span>.  
-// As a result, this project became a strong validation of my skills in 3D, but above all of my understanding and control of 
-// <span class="highlight">game feel</span>.
-// </p>
+     {
+         Date: "1 mois - December/2025",
+        Title: 'Raw Bim - Rush 🧊',
+        resume: `My assignment on this project was very specific: to recreate an already existing game.
+My only areas of differentiation were the game feel and the assets.
+This project therefore validated my skills in 3D, but above all in game feel.`,
+        description: `<p>
+For this project, my assignment was extremely <span class="highlight">specific</span>: reproducing an already existing game.  
+This constraint left me with only two real axes of differentiation: 
+<span class="highlight">game feel</span> and <span class="highlight">assets</span>.  
+As a result, this project became a strong validation of my skills in 3D, but above all of my understanding and control of 
+<span class="highlight">game feel</span>.
+</p>
 
-// <h4>Game Feel Through Animation</h4>
-// <p>
-// The core of my work focused almost entirely on <span class="highlight">animation</span>.  
-// My objective was to ensure that every animation transition felt meaningful and context-aware, so that the player would remain engaged and curious, 
-// constantly discovering new visual combinations through the different solutions available to them.
-// </p>
+<h4>Game Feel Through Animation</h4>
+<p>
+The core of my work focused almost entirely on <span class="highlight">animation</span>.  
+My objective was to ensure that every animation transition felt meaningful and context-aware, so that the player would remain engaged and curious, 
+constantly discovering new visual combinations through the different solutions available to them.
+</p>
 
-// <h4>Modular and Pseudo-Procedural Animation System</h4>
-// <p>
-// To achieve this, I designed a fully <span class="highlight">modular animation system</span> with pseudo-procedural transitions.  
-// Instead of relying on fixed animation chains, the system dynamically adapts transitions based on the current situation, allowing animations to emerge 
-// naturally from gameplay decisions.
-// </p>
+<h4>Modular and Pseudo-Procedural Animation System</h4>
+<p>
+To achieve this, I designed a fully <span class="highlight">modular animation system</span> with pseudo-procedural transitions.  
+Instead of relying on fixed animation chains, the system dynamically adapts transitions based on the current situation, allowing animations to emerge 
+naturally from gameplay decisions.
+</p>
 
-// <h4>Simulation-Driven Animation Logic</h4>
-// <p>
-// When the player decides to launch the simulation, an invisible cube first runs through the entire path prepared by the player in a single frame.  
-// This step allows the system to generate a precise <span class="highlight">list of actions</span>, which is then passed to the visible cube displayed on screen.
-// </p>
+<h4>Simulation-Driven Animation Logic</h4>
+<p>
+When the player decides to launch the simulation, an invisible cube first runs through the entire path prepared by the player in a single frame.  
+This step allows the system to generate a precise <span class="highlight">list of actions</span>, which is then passed to the visible cube displayed on screen.
+</p>
 
-// <p>
-// The visible cube reads this action list sequentially, and each action becomes an opportunity for 
-// <span class="highlight">emergent animation</span>.  
-// The animation played is influenced by three elements: the previous animation, the current one, and the next upcoming action.  
-// This context-aware approach enables unexpected, often humorous animation results.
-// </p>
+<p>
+The visible cube reads this action list sequentially, and each action becomes an opportunity for 
+<span class="highlight">emergent animation</span>.  
+The animation played is influenced by three elements: the previous animation, the current one, and the next upcoming action.  
+This context-aware approach enables unexpected, often humorous animation results.
+</p>
 
-// <h4>Emergence and Player Experience</h4>
-// <p>
-// This system naturally produces <span class="highlight">fun and surprising animations</span>, perfectly aligned with the experience I wanted the player to feel.  
-// By letting animations emerge from the interaction between systems rather than being strictly authored, the game maintains a sense of freshness and 
-// playfulness, reinforcing engagement through discovery.
-// </p>
+<h4>Emergence and Player Experience</h4>
+<p>
+This system naturally produces <span class="highlight">fun and surprising animations</span>, perfectly aligned with the experience I wanted the player to feel.  
+By letting animations emerge from the interaction between systems rather than being strictly authored, the game maintains a sense of freshness and 
+playfulness, reinforcing engagement through discovery.
+</p>
 
-// <h4>Final Outcome</h4>
-// <p>
-// Through this project, I was able to demonstrate how a constrained reproduction exercise can become a powerful exploration of 
-// <span class="highlight">game feel</span>.  
-// The emphasis on animation systems and emergent behavior confirmed my interest in gameplay programming, systemic design, and player-driven experiences.
-// </p>
-// `,
-//         tags: ["love/Procedural", 'love/Puzzel','engine/Mobile', 'engine/Unity', 'lang/C#'],
-//         collabs: [`Collaborators:`, `Dev : <br> ${MATHYS} <br>  ${MARCO}  <br>  ${MUHAMMAD} <br>  ${MAYSON} `],
-//         video: 'Assets/Demo/Raw_Bim_Final.mp4',
-//         poster: 'Assets/Demo/Raw_Bim_Final.mp4'
-//     },
+<h4>Final Outcome</h4>
+<p>
+Through this project, I was able to demonstrate how a constrained reproduction exercise can become a powerful exploration of 
+<span class="highlight">game feel</span>.  
+The emphasis on animation systems and emergent behavior confirmed my interest in gameplay programming, systemic design, and player-driven experiences.
+</p>
+`,
+        tags: ["love/Procedural", 'love/Puzzel','engine/Mobile', 'engine/Unity', 'lang/C#'],
+        video: 'Assets/Demo/Raw_Bim_Final.mp4',
+        poster: 'Assets/Demo/Raw_Bim_Final.mp4'
+    },
     {
-        Date: "June/2025",
+        Date: "2 jours - June/2025",
         Title: 'Hope - Survival Game 🐀',
         resume: `   <strong>Prototype created with the Red Cross ✚</strong><br>
     I wanted to deliver a strong message through <u>gameplay</u>: 
@@ -267,7 +289,7 @@ emergent systems, and experimental AI integration.
         poster: 'Assets/Demo/Hope.mp4'
     },
     {
-        Date: "April/2025",
+        Date: "2 mois - April/2025",
         Title: 'Tokotem - Sokoban',
         resume: ` <strong>First project with multiple developers 👨‍💻👩‍💻</strong><br>
     We wanted to make a <em>simple promise</em> to our players, but one that meant a lot.  
@@ -308,7 +330,7 @@ emergent systems, and experimental AI integration.
         poster: 'Assets/Demo/Tokotem.mp4'
     },
     {
-        Date: "December/2024",
+        Date: "2 mois - December/2024",
         Title: 'Shmup - Shoot Them Up 🚀',
         resume: `<strong>First solo project</strong> 👨‍💻.<br>
     I wanted to <em>combine speed, visuals, and feedback</em>.  

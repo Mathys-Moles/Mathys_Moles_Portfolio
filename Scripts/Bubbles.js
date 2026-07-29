@@ -4,7 +4,7 @@ canvas.width = window.innerWidth;
 canvas.height = window.innerHeight;
 
 const videoPaths = ['Assets/Demo/Hope.mp4' ,'Assets/Demo/SHUMP _ MUSIC GAME.mp4','Assets/Demo/TOKOTEM_SOKOBAN.mp4','Assets/Demo/Miam - Serious Game.mp4','Assets/Demo/AlgoVersGamePlay-GameJam.mp4','Assets/Demo/Patoune_IA.mp4'
-  , 'Assets/Demo/Utility_IA/Utility_IA_IN_INSPECTOR.mp4','Assets/Demo/Utility_IA/Utility_IA_IN_GAME.mp4'
+  , 'Assets/Demo/Utility_IA/Utility_IA_IN_INSPECTOR.mp4','Assets/Demo/Utility_IA/Utility_IA_IN_GAME.mp4','Assets/Demo/AnnedeBretagne.mp4'
 ];
 let availableMedia = [...videoPaths];
 
