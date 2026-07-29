@@ -24,6 +24,9 @@ const DECOR_RESPAWN_RATE = 0.05;
 
 let mouseX = -1000, mouseY = -1000;
 
+const PARTICLE_COLOR_MEDIA = { r: 232, g: 167, b: 239 }; 
+const PARTICLE_COLOR_DECOR = { r: 138, g: 43, b: 226 }; 
+
 class Particle {
   constructor(x, y, color) {
     this.x=x; this.y=y;
@@ -31,7 +34,7 @@ class Particle {
     this.speedX=(Math.random()-0.5)*6;
     this.speedY=(Math.random()-0.5)*6;
     this.life=40+Math.random()*30;
-    this.color=color;
+    this.color = color || PARTICLE_COLOR_MEDIA; // {r,g,b}
     this.opacity=1;
   }
   update(){
@@ -41,9 +44,10 @@ class Particle {
     this.opacity = Math.max(0,this.life/70);
   }
   draw(){
+    const {r,g,b} = this.color;
     const gradient=ctx.createRadialGradient(this.x,this.y,0,this.x,this.y,this.radius);
     gradient.addColorStop(0,`rgba(255,255,255,${this.opacity})`);
-    gradient.addColorStop(0.5,`${this.color.replace('0.7',this.opacity*0.7)}`);
+    gradient.addColorStop(0.5,`rgba(${r},${g},${b},${this.opacity*0.7})`);
     gradient.addColorStop(1,'rgba(255,255,255,0)');
     ctx.beginPath();
     ctx.arc(this.x,this.y,this.radius,0,Math.PI*2);
@@ -167,7 +171,8 @@ function spawnDecorative(){
 function explodeBubble(bubble){
   bubble.alive=false;
   if(bubble.isMedia) bubble.mediaElem.remove();
-  for(let i=0;i<25;i++) particles.push(new Particle(bubble.x,bubble.y,'rgba(138,43,226,0.08)'));
+  const color = bubble.isDecor ? PARTICLE_COLOR_DECOR : PARTICLE_COLOR_MEDIA;
+  for(let i=0;i<25;i++) particles.push(new Particle(bubble.x,bubble.y,color));
   if(bubble.isMedia && bubble.mediaElem.src){
     availableMedia.push(bubble.mediaElem.src);
   }

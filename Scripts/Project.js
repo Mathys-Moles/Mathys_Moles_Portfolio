@@ -12,19 +12,28 @@ const PROJECTS = [
       {
         Date: "2 mois - Mai/2026",
         Title: 'VR - Experience',
-        resume: `.`,
+        resume: `prototype oeuvre interactive`,
         description: `.`,
-        tags: [],
+        tags: ['love/Prototype','love/VR','engine/Unity'],
         collabs: [`Collaborators:`, `Dev : <br> ${MATHYS} <br> ${MARCO}`],
         video: 'Assets/Demo/AnnedeBretagne.mp4',
         poster: 'Assets/Demo/AnnedeBretagne.mp4'
     },
-  
+      {
+        Date: "1 mois - Avril/2026",
+        Title: 'Multijoueur temps réel',
+        resume: `s'incroniser une balle a haute vitesse parfaitement même avec une mauvais co`,
+        description: `.`,
+        tags: [ 'love/Online', 'engine/Unity'],
+        collabs: [`Collaborators:`, `Dev : <br> ${MATHYS} <br> ${MARCO}`],
+        video: '',
+        poster: ''
+    },
     
     {
         Date: "1 semain - March/2026",
         Title: 'Enemy With Utility IA 🔫🤖',
-        resume: `.`,
+        resume: `Systeme d'ia simbolique`,
         description: `.`,
         tags: ['love/IA', 'love/Utility IA',  'love/Solo Dev', 'engine/Unity', 'lang/C#'],
         collabs: [`Collaborators:`, `Dev : <br> ${MATHYS}`],
@@ -34,9 +43,9 @@ const PROJECTS = [
        {
         Date: "2 jours - Janvier/2026",
         Title: 'Tool - Music',
-        resume: `.`,
+        resume: `Outile facilement déploiyable pour syncroniser des event a une music de diferente manierre`,
         description: `.`,
-        tags: [],
+        tags: ['engine/Unity'],
         collabs: [`Collaborators:`, `Dev : <br> ${MATHYS} <br> ${MARCO}`],
         video: '',
         poster: ''
@@ -46,7 +55,7 @@ const PROJECTS = [
         Title: 'Platformer - Selva',
         resume: `.`,
         description: `.`,
-        tags: [],
+        tags: ['engine/Unity'],
         collabs: [`Collaborators:`, `Dev : <br> ${MATHYS} <br> <a href="https://www.linkedin.com/in/guillaume-julia-a1200836b/" target="_blank rel="noopener"">Guillaume JULIA</a>`, `Art : <br>  <a href="https://www.linkedin.com/in/l%C3%A9%C3%AFa-t%C3%A9llez-395841399/" target="_blank rel="noopener""></a>`],
         video: '',
         poster: ''
@@ -419,7 +428,7 @@ function AddProjects(projects = PROJECTS) {
 let tagsSelectorSection = document.getElementById("ButtonTagsContainer");
 
 let tagbuttons = new Set();
-const goodTags = ["All","Unity","Godot","C#","IA"];
+const goodTags = ["All","Unity","Godot","IA", "Online", "VR"];
 function CreateTagsSelector()
 {
     goodTags.forEach(tag => {
