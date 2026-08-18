@@ -155,11 +155,11 @@ document.getElementById("HomePageButton").addEventListener("click", () => {
     document.getElementById("HomePage").scrollIntoView({ behavior: "smooth", block: "start" });
 });
 
-const SCROLL_BUTTON = document.getElementById("ScrollButton");
-let scrollValue = window.innerHeight;
-SCROLL_BUTTON.addEventListener("click", () => {
-    window.scrollBy({ top: scrollValue, left: 0, behavior: "smooth" });
-});
+// const SCROLL_BUTTON = document.getElementById("ScrollButton");
+// let scrollValue = window.innerHeight;
+// SCROLL_BUTTON.addEventListener("click", () => {
+//     window.scrollBy({ top: scrollValue, left: 0, behavior: "smooth" });
+// });
 
 const buttons = document.querySelectorAll("nav p.button");
 buttons.forEach(btn => {
@@ -169,15 +169,15 @@ buttons.forEach(btn => {
     });
 });
 
-window.addEventListener("scroll", () => {
-    if (window.scrollY + window.innerHeight >= document.documentElement.scrollHeight) {
-        SCROLL_BUTTON.style.transform = "rotate(180deg)";
-        scrollValue = -document.documentElement.scrollHeight;
-    } else {
-        SCROLL_BUTTON.style.transform = "rotate(0deg)";
-        scrollValue = window.innerHeight;
-    }
-});
+// window.addEventListener("scroll", () => {
+//     if (window.scrollY + window.innerHeight >= document.documentElement.scrollHeight) {
+//         SCROLL_BUTTON.style.transform = "rotate(180deg)";
+//         scrollValue = -document.documentElement.scrollHeight;
+//     } else {
+//         SCROLL_BUTTON.style.transform = "rotate(0deg)";
+//         scrollValue = window.innerHeight;
+//     }
+// });
 
 //=========================
 // FADE-UP INTERSECTION
