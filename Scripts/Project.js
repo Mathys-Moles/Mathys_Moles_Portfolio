@@ -37,8 +37,8 @@ const PROJECTS = [
         description: `.`,
         tags: ['love/IA', 'love/Utility IA',  'love/Solo Dev', 'engine/Unity', 'lang/C#'],
         collabs: [`Collaborators:`, `Dev : <br> ${MATHYS}`],
-        video: 'Assets/Projects/Utility_IA/Utility_IA_MIX.mp4',
-        poster: 'Assets/Projects/Utility_IA/Utility_Mix.mp4'
+        video: 'Assets/Projects/Utility_IA/Utility_IA_Mix.mp4',
+        poster: 'Assets/Projects/Utility_IA/Utility_IA_Mix.mp4'
     },
        {
         Date: "2 jours - Janvier/2026",
@@ -155,7 +155,7 @@ Before reaching any concrete gameplay outcome, the main challenge was mastering
 The documentation was often fragmented, and the underlying AI logic required a deep understanding of data flow, tensors, and inference constraints.  
 This phase represented a significant part of the project and shaped its strong <span class="highlight">experimental nature</span>.
 </p>
-<img src="Assets/Demo/Bug.png" class="image-placeholder" alt="Bug_Patoune" style="width: 60%;">
+<img src="Assets/Projects/Patoune_Bug.png" class="image-placeholder" alt="Bug_Patoune" style="width: 60%;">
 
 <h4>Procedural Robot Interactions</h4>
 <p>
@@ -163,7 +163,7 @@ To give physical presence to the AI, I introduced a <span class="highlight">proc
 Using an <span class="highlight">IK-based system</span>, the robot could interact with the player in ways that go beyond simple text output.  
 It can greet the player by waving, reach for objects, and respond through body language, reinforcing the feeling of a tangible AI entity.
 </p>
-<video  class="image-placeholder" src="Assets/Demo/Procedural_Patoune.mp4" controls playsinline></video>
+<video  class="image-placeholder" src="Assets/Projects/Patoune_Procedural.mp4" controls playsinline></video>
 
 <h4>A Collective R&D Effort</h4>
 <p>
@@ -241,6 +241,7 @@ The emphasis on animation systems and emergent behavior confirmed my interest in
 </p>
 `,
         tags: ["love/Procedural", 'love/Puzzel','engine/Mobile', 'engine/Unity', 'lang/C#'],
+        // TODO: Raw_Bim_Final.mp4 n'existe pas dans le repo (jamais commit/pushé) — retrouve-le en local et ajoute-le
         video: 'Assets/Projects/Raw_Bim_Final.mp4',
         poster: 'Assets/Projects/Raw_Bim_Final.mp4'
     },

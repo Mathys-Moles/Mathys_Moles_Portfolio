@@ -390,7 +390,7 @@ nav .ender:hover::after {
   padding: 3rem 1rem 3rem 1rem;
   box-sizing: border-box;
   background: linear-gradient(180deg, #070708 0%, #0b0c0f 100%);
-  background-image: url(../Assets/background/ENDER.png);
+  background-image: url(../Assets/background/TOURAKI_WEB.jpg);
   background-size: cover;
   color: var(--text);
   font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
@@ -549,7 +549,7 @@ p {
   width: 100vw;
 
   background-color: aliceblue;
-  background-image: url(../Assets/background/ENDER.png);
+  background-image: url(../Assets/background/TOURAKI_WEB.jpg);
   background-size: cover;
 }
 
