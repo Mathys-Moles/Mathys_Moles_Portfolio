@@ -3,8 +3,7 @@ const ctx = canvas.getContext('2d');
 canvas.width = window.innerWidth;
 canvas.height = window.innerHeight;
 
-const videoPaths = ['Assets/Demo/Hope.mp4' ,'Assets/Demo/SHUMP _ MUSIC GAME.mp4','Assets/Demo/TOKOTEM_SOKOBAN.mp4','Assets/Demo/Miam - Serious Game.mp4','Assets/Demo/AlgoVersGamePlay-GameJam.mp4','Assets/Demo/Patoune_IA.mp4'
-  , 'Assets/Demo/Utility_IA/Utility_IA_IN_INSPECTOR.mp4','Assets/Demo/Utility_IA/Utility_IA_IN_GAME.mp4','Assets/Demo/AnnedeBretagne.mp4'
+const videoPaths = ['Assets/Projects/Utility_IA/Utility_IA_GameE.mp4','Assets/Projects/Utility_IA/Utility_IA_Mix.mp4','Assets/Projects/AnnedeBretagne.mp4','Assets/Projects/Charlie.mp4','Assets/Projects/Hope.mp4','Assets/Projects/Miam_Serious_Game.mp4','Assets/Projects/Patoune_IA.mp4','Assets/Projects/Patoune_Procedural.mp4','Assets/Projects/Shmup.mp4','Assets/Projects/Tokotem.mp4'
 ];
 let availableMedia = [...videoPaths];
 

@@ -16,8 +16,8 @@ const PROJECTS = [
         description: `.`,
         tags: ['love/Prototype','love/VR','engine/Unity'],
         collabs: [`Collaborators:`, `Dev : <br> ${MATHYS} <br> ${MARCO}`],
-        video: 'Assets/Demo/AnnedeBretagne.mp4',
-        poster: 'Assets/Demo/AnnedeBretagne.mp4'
+        video: 'Assets/Projects/AnnedeBretagne.mp4',
+        poster: 'Assets/Projects/AnnedeBretagne.mp4'
     },
       {
         Date: "1 mois - Avril/2026",
@@ -37,8 +37,8 @@ const PROJECTS = [
         description: `.`,
         tags: ['love/IA', 'love/Utility IA',  'love/Solo Dev', 'engine/Unity', 'lang/C#'],
         collabs: [`Collaborators:`, `Dev : <br> ${MATHYS}`],
-        video: 'Assets/Demo/Utility_IA/Utility_IA_MIX.mp4',
-        poster: 'Assets/Demo/Utility_IA/Utility_IA_MIX.mp4'
+        video: 'Assets/Projects/Utility_IA/Utility_IA_MIX.mp4',
+        poster: 'Assets/Projects/Utility_IA/Utility_Mix.mp4'
     },
        {
         Date: "2 jours - Janvier/2026",
@@ -83,8 +83,8 @@ const PROJECTS = [
   <!--<div class="image-placeholder">[Final game screenshot]</div>--!>`,
         tags: ['love/Game Jame', 'love/Algorithm', 'love/Puzzle', 'love/Solo Dev', 'engine/Godot', 'lang/C#'],
         collabs: [`Collaborators:`, `GD : <br> ${MATHYS} <br>  ${MARCO}  <br>  ${MUHAMMAD}`, `Dev : <br> ${MATHYS}`, `Art : <br> ${CHLOE}`],
-        video: 'Assets/Demo/AlgoVersGamePlay-GameJam.mp4',
-        poster: 'Assets/Demo/AlgoVersGamePlay-GameJam.mp4'
+        video: 'Assets/Projects/Charlie.mp4',
+        poster: 'Assets/Projects/Charlie.mp4'
     },
     {
         Date: " 3 semain - May/2025",
@@ -123,8 +123,8 @@ const PROJECTS = [
 `,
         tags: ['love/Serious Game', 'love/OBG', 'love/Solo Dev', 'engine/Mobile', 'engine/Godot', 'lang/C#'],
         collabs: [`Collaborators:`, `Dev : <br> ${MATHYS}`, `Art : <br> ${CHLOE}`],
-        video: 'Assets/Demo/Miam - Serious Game.mp4',
-        poster: 'Assets/Demo/Miam - Serious Game.mp4'
+        video: 'Assets/Projects/Miam_Serious_Game.mp4',
+        poster: 'Assets/Projects/Miam_Serious_Game.mp4'
     },
     {
         Date: "1 semain - September/2025",
@@ -182,8 +182,8 @@ emergent systems, and experimental AI integration.
 `,
         tags: ["love/Procedural", 'love/IA', 'love/LLM','engine/Unity', 'lang/C#'],
         collabs: [`Collaborators:`, `Dev : <br> ${MATHYS} <br>  ${MARCO}  <br>  ${MUHAMMAD} <br>  ${MAYSON} `],
-        video: 'Assets/Demo/Patoune_IA.mp4',
-        poster: 'Assets/Demo/Patoune_IA.mp4'
+        video: 'Assets/Projects/Patoune_IA.mp4',
+        poster: 'Assets/Projects/Patoune_IA.mp4'
     },
      {
          Date: "1 mois - December/2025",
@@ -241,8 +241,8 @@ The emphasis on animation systems and emergent behavior confirmed my interest in
 </p>
 `,
         tags: ["love/Procedural", 'love/Puzzel','engine/Mobile', 'engine/Unity', 'lang/C#'],
-        video: 'Assets/Demo/Raw_Bim_Final.mp4',
-        poster: 'Assets/Demo/Raw_Bim_Final.mp4'
+        video: 'Assets/Projects/Raw_Bim_Final.mp4',
+        poster: 'Assets/Projects/Raw_Bim_Final.mp4'
     },
     {
         Date: "2 jours - June/2025",
@@ -294,8 +294,8 @@ The emphasis on animation systems and emergent behavior confirmed my interest in
   `,
         tags: ['love/Serious Game', 'love/Survival', 'love/Narrative Game', 'engine/Godot', 'lang/C#'],
         collabs: [`Collaborators:`, `Dev :  <br> ${MATHYS} <br>  ${MARCO}  <br>  ${MAYSON}`, `Art : <br> ${CHLOE}`],
-        video: 'Assets/Demo/Hope.mp4',
-        poster: 'Assets/Demo/Hope.mp4'
+        video: 'Assets/Projects/Hope.mp4',
+        poster: 'Assets/Projects/Hope.mp4'
     },
     {
         Date: "2 mois - April/2025",
@@ -335,8 +335,8 @@ The emphasis on animation systems and emergent behavior confirmed my interest in
   `,
         tags: ['love/Puzzle', ,'engine/Fake 3D', 'engine/Godot', 'lang/C#'],
         collabs: [`Collaborators:`, `Dev :  <br> ${MATHYS} <br>  ${JACOB}  <br>  ${MUHAMMAD}`, `Art : <br> ${CHLOE}`],
-        video: 'Assets/Demo/TOKOTEM_SOKOBAN.mp4',
-        poster: 'Assets/Demo/Tokotem.mp4'
+        video: 'Assets/Projects/Tokotem.mp4',
+        poster: 'Assets/Projects/Tokotem.mp4'
     },
     {
         Date: "2 mois - December/2024",
@@ -370,8 +370,8 @@ The emphasis on animation systems and emergent behavior confirmed my interest in
   `,
         tags: ['love/Solo Dev', 'love/Action',"love/Shmup", 'engine/Godot', 'lang/C#'],
         collabs: [`Collaborators:`, `Dev :  <br> ${MATHYS}`],
-        video: 'Assets/Demo/SHUMP _ MUSIC GAME.mp4',
-        poster: 'Assets/Demo/Shmup.mp4'
+        video: 'Assets/Projects/Shmup.mp4',
+        poster: 'Assets/Projects/Shmup.mp4'
     },
 ];
 
