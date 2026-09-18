@@ -390,7 +390,7 @@ nav .ender:hover::after {
   padding: 3rem 1rem 3rem 1rem;
   box-sizing: border-box;
   background: linear-gradient(180deg, #070708 0%, #0b0c0f 100%);
-  background-image: url(../Assets/background/TOURAKI_WEB.jpg);
+/**  background-image: url(../Assets/background/TOURAKI_WEB.jpg);**/
   background-size: cover;
   color: var(--text);
   font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
@@ -549,7 +549,7 @@ p {
   width: 100vw;
 
   background-color: aliceblue;
-  background-image: url(../Assets/background/TOURAKI_WEB.jpg);
+
   background-size: cover;
 }
 
@@ -584,9 +584,40 @@ p {
 }
 
 #BackProjects {
+  position: relative;
+ background-color: #0f1115;
+
+}
+
+#BackProjects::before {
+  content: "";
+  position: absolute;
+  inset: 0;
   background-size: cover;
   background-repeat: repeat-y;
   background-image: url(../Assets/background/TOURAKI_WEB.jpg);
+
+  /* Fade transparent en haut → visible */
+  mask-image: linear-gradient(
+    to bottom,
+    transparent 0,
+    black 600px
+  );
+
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    transparent 0,
+    black 600px
+  );
+
+  z-index: 0;
+  pointer-events: none;
+}
+
+#BackProjects > * {
+  position: relative;
+  z-index: 1;
+  
 }
 
 h3 {

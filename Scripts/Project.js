@@ -26,7 +26,7 @@ const PROJECTS = [
         description: `.`,
         tags: [ 'love/Online', 'engine/Unity'],
         collabs: [`Collaborators:`, `Dev : <br> ${MATHYS} <br> ${MARCO}`],
-        video: '',
+        video: 'Assets/Projects/BounceArena.mp4',
         poster: ''
     },
     
@@ -57,8 +57,8 @@ const PROJECTS = [
         description: `.`,
         tags: ['engine/Unity'],
         collabs: [`Collaborators:`, `Dev : <br> ${MATHYS} <br> <a href="https://www.linkedin.com/in/guillaume-julia-a1200836b/" target="_blank rel="noopener"">Guillaume JULIA</a>`, `Art : <br>  <a href="https://www.linkedin.com/in/l%C3%A9%C3%AFa-t%C3%A9llez-395841399/" target="_blank rel="noopener""></a>`],
-        video: '',
-        poster: ''
+        video: 'Assets/Projects/Selva.mp4',
+        poster: 'Assets/Projects/Selva.mp4'
     },
     {
         Date: "5 jours - July/2025",
@@ -185,66 +185,7 @@ emergent systems, and experimental AI integration.
         video: 'Assets/Projects/Patoune_IA.mp4',
         poster: 'Assets/Projects/Patoune_IA.mp4'
     },
-     {
-         Date: "1 mois - December/2025",
-        Title: 'Raw Bim - Rush 🧊',
-        resume: `My assignment on this project was very specific: to recreate an already existing game.
-My only areas of differentiation were the game feel and the assets.
-This project therefore validated my skills in 3D, but above all in game feel.`,
-        description: `<p>
-For this project, my assignment was extremely <span class="highlight">specific</span>: reproducing an already existing game.  
-This constraint left me with only two real axes of differentiation: 
-<span class="highlight">game feel</span> and <span class="highlight">assets</span>.  
-As a result, this project became a strong validation of my skills in 3D, but above all of my understanding and control of 
-<span class="highlight">game feel</span>.
-</p>
-
-<h4>Game Feel Through Animation</h4>
-<p>
-The core of my work focused almost entirely on <span class="highlight">animation</span>.  
-My objective was to ensure that every animation transition felt meaningful and context-aware, so that the player would remain engaged and curious, 
-constantly discovering new visual combinations through the different solutions available to them.
-</p>
-
-<h4>Modular and Pseudo-Procedural Animation System</h4>
-<p>
-To achieve this, I designed a fully <span class="highlight">modular animation system</span> with pseudo-procedural transitions.  
-Instead of relying on fixed animation chains, the system dynamically adapts transitions based on the current situation, allowing animations to emerge 
-naturally from gameplay decisions.
-</p>
-
-<h4>Simulation-Driven Animation Logic</h4>
-<p>
-When the player decides to launch the simulation, an invisible cube first runs through the entire path prepared by the player in a single frame.  
-This step allows the system to generate a precise <span class="highlight">list of actions</span>, which is then passed to the visible cube displayed on screen.
-</p>
-
-<p>
-The visible cube reads this action list sequentially, and each action becomes an opportunity for 
-<span class="highlight">emergent animation</span>.  
-The animation played is influenced by three elements: the previous animation, the current one, and the next upcoming action.  
-This context-aware approach enables unexpected, often humorous animation results.
-</p>
-
-<h4>Emergence and Player Experience</h4>
-<p>
-This system naturally produces <span class="highlight">fun and surprising animations</span>, perfectly aligned with the experience I wanted the player to feel.  
-By letting animations emerge from the interaction between systems rather than being strictly authored, the game maintains a sense of freshness and 
-playfulness, reinforcing engagement through discovery.
-</p>
-
-<h4>Final Outcome</h4>
-<p>
-Through this project, I was able to demonstrate how a constrained reproduction exercise can become a powerful exploration of 
-<span class="highlight">game feel</span>.  
-The emphasis on animation systems and emergent behavior confirmed my interest in gameplay programming, systemic design, and player-driven experiences.
-</p>
-`,
-        tags: ["love/Procedural", 'love/Puzzel','engine/Mobile', 'engine/Unity', 'lang/C#'],
-        // TODO: Raw_Bim_Final.mp4 n'existe pas dans le repo (jamais commit/pushé) — retrouve-le en local et ajoute-le
-        video: 'Assets/Projects/Raw_Bim_Final.mp4',
-        poster: 'Assets/Projects/Raw_Bim_Final.mp4'
-    },
+     
     {
         Date: "2 jours - June/2025",
         Title: 'Hope - Survival Game 🐀',
